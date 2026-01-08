@@ -1,0 +1,19 @@
+{
+  "menu": [
+    {
+      "title": "Students",
+      "url": "/695d0fcf2a9f5800129d01da",
+      "icon": "UserCheck",
+      "isActive": true
+    },
+    {
+      "title": "Courses",
+      "url": "/695d0fcf2a9f5800129d01a3"
+    },
+    {
+      "title": "Course Offering",
+      "url": "/695d0fcf2a9f5800129d01ba",
+      "icon": "Library"
+    }
+  ]
+}

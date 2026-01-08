@@ -1,0 +1,1627 @@
+{
+  "view_fields": {
+    "62b4145c3fd6fa779848acb6": [
+      {
+        "label": "First Name",
+        "key": "first_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 51.80000305175781
+      },
+      {
+        "label": "Middle Name",
+        "key": "middle_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 360,
+        "y": 51.80000305175781
+      },
+      {
+        "label": "Last Name",
+        "key": "last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 620,
+        "y": 51.80000305175781
+      },
+      {
+        "label": "Email",
+        "key": "email",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 121.80000305175781
+      },
+      {
+        "label": "Title",
+        "key": "title",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 365,
+        "y": 121.80000305175781
+      },
+      {
+        "label": "Address",
+        "key": "address",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 620,
+        "y": 121.80000305175781
+      },
+      {
+        "label": "Phone Number",
+        "key": "phone_number",
+        "input_type": "PHONE_COUNTRY_CODE",
+        "width": 300,
+        "height": 70,
+        "x": 365,
+        "y": 191.8000030517578
+      },
+      {
+        "label": "Name",
+        "key": "name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 191.8000030517578
+      }
+    ],
+    "695d0fcf2a9f5800129d03de": [
+      {
+        "input_type": "SINGLE_LINE_CONTENT",
+        "width": 540,
+        "height": 40,
+        "x": 10,
+        "y": 5
+      },
+      {
+        "label": "Education Type",
+        "key": "education_type",
+        "input_type": "SELECT",
+        "width": 460,
+        "height": 70,
+        "x": 10,
+        "y": 55
+      },
+      {
+        "label": "School Name",
+        "key": "school_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 605,
+        "height": 70,
+        "x": 585,
+        "y": 55
+      },
+      {
+        "label": "Graduated Date",
+        "key": "graduated_date",
+        "input_type": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 120
+      },
+      {
+        "label": "Address",
+        "key": "address",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 275,
+        "height": 70,
+        "x": 582.5,
+        "y": 120
+      },
+      {
+        "label": "Address 2nd Line",
+        "key": "address_2nd_line",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 315,
+        "height": 70,
+        "x": 875,
+        "y": 120
+      },
+      {
+        "label": "Graduated",
+        "key": "graduated",
+        "input_type": "CHECKBOX",
+        "width": 220,
+        "height": 35,
+        "x": 7.5,
+        "y": 140
+      },
+      {
+        "label": "Transcript Requested",
+        "key": "transcript_requested",
+        "input_type": "CHECKBOX",
+        "width": 215,
+        "height": 40,
+        "x": 10,
+        "y": 185
+      },
+      {
+        "label": "Transcript Requested Date",
+        "key": "transcript_requested_date",
+        "input_type": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 185
+      },
+      {
+        "label": "City",
+        "key": "city",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 185,
+        "height": 70,
+        "x": 585,
+        "y": 185
+      },
+      {
+        "label": "State",
+        "key": "state",
+        "input_type": "ENTITY",
+        "width": 205,
+        "height": 65,
+        "x": 780,
+        "y": 185
+      },
+      {
+        "label": "Zip",
+        "key": "zip",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 990,
+        "y": 185
+      },
+      {
+        "label": "Transcript Received Date",
+        "key": "transcript_received_date",
+        "input_type": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 250
+      },
+      {
+        "label": "School Phone",
+        "key": "school_phone",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 260,
+        "height": 70,
+        "x": 585,
+        "y": 250
+      },
+      {
+        "label": "School Fax",
+        "key": "school_fax",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 320,
+        "height": 70,
+        "x": 855,
+        "y": 250
+      },
+      {
+        "label": "Transcript Received",
+        "key": "transcript_received",
+        "input_type": "CHECKBOX",
+        "width": 215,
+        "height": 45,
+        "x": 10,
+        "y": 255
+      },
+      {
+        "label": "Comments",
+        "key": "comments",
+        "input_type": "MULTI_LINE_TEXT",
+        "width": 1185,
+        "height": 110,
+        "x": 10,
+        "y": 315
+      }
+    ],
+    "695d0fcf2a9f5800129d03e5": [
+      {
+        "label": "Driver's License",
+        "key": "drivers_license",
+        "input_type": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 11,
+        "y": 5.711803436279297
+      },
+      {
+        "label": "Social Security Card",
+        "key": "social_security_card",
+        "input_type": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 450,
+        "y": 5.711803436279297
+      },
+      {
+        "label": "Official High School transcript or GED certificate",
+        "key": "official_high_school_transcript_or_ged_certificate",
+        "input_type": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 11,
+        "y": 125
+      },
+      {
+        "label": "Official College transcript(s)",
+        "key": "official_college_transcripts",
+        "input_type": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 450,
+        "y": 125
+      },
+      {
+        "label": "Evaluation document(s) of foreign transcripts, high school, or college",
+        "key": "evaluation_documents_of_foreign_transcripts_high_school_or_college",
+        "input_type": "FILE",
+        "width": 840,
+        "height": 75,
+        "x": 11,
+        "y": 245
+      }
+    ],
+    "695d0fcf2a9f5800129d03f4": [
+      {
+        "label": "Student ID",
+        "key": "student_id",
+        "input_type": "AUTO_INCREMENT_NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Paternal Last Name",
+        "key": "paternal_last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 10
+      },
+      {
+        "label": "Maternal Last Name",
+        "key": "maternal_last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 10
+      },
+      {
+        "label": "Photo",
+        "key": "photo",
+        "input_type": "IMAGE",
+        "width": 200,
+        "height": 205,
+        "x": 840,
+        "y": 75
+      },
+      {
+        "label": "Gender",
+        "key": "gender",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 90
+      },
+      {
+        "label": "Date of Birth",
+        "key": "date_of_birth",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 90
+      },
+      {
+        "label": "Age",
+        "key": "age",
+        "input_type": "FORMULA",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 170
+      },
+      {
+        "label": "Place of Birth",
+        "key": "place_of_birth",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 170
+      },
+      {
+        "label": "Marital Status",
+        "key": "marital_status",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 250
+      },
+      {
+        "label": "Ethnicity",
+        "key": "ethnicity",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 250
+      },
+      {
+        "label": "Country/Citizen",
+        "key": "country_citizen",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 330
+      },
+      {
+        "label": "Citizenship",
+        "key": "citizenship",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 330
+      },
+      {
+        "label": "SSN",
+        "key": "ssn",
+        "input_type": "MASKED",
+        "width": 220,
+        "height": 60,
+        "x": 770,
+        "y": 330
+      },
+      {
+        "label": "SSN Verified",
+        "key": "ssn_verified",
+        "input_type": "CHECKBOX",
+        "width": 115,
+        "height": 15,
+        "x": 1000,
+        "y": 352.5
+      },
+      {
+        "label": "Drivers License",
+        "key": "drivers_license",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 410
+      },
+      {
+        "label": "Driver License State",
+        "key": "driver_license_state",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 410
+      },
+      {
+        "label": "State of Residency",
+        "key": "state_of_residency",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 410
+      },
+      {
+        "label": "FERPA Block",
+        "key": "ferpa_block",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 490
+      },
+      {
+        "label": "Badge ID",
+        "key": "badge_id",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 490
+      },
+      {
+        "label": "Previous College",
+        "key": "previous_college",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 490
+      },
+      {
+        "label": "Prev Certifications/Licenses",
+        "key": "prev_certifications_licenses",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 570
+      },
+      {
+        "label": "High School GPA",
+        "key": "high_school_gpa",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 570
+      },
+      {
+        "label": "Laptop",
+        "key": "laptop",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 570
+      },
+      {
+        "label": "School User Defined 3",
+        "key": "scholl_user_defined_3",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 650
+      },
+      {
+        "label": "School User Defined 4",
+        "key": "scholl_user_defined_5_duplicate_1",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 650
+      },
+      {
+        "label": "School User Defined 5",
+        "key": "scholl_user_defined_5",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 650
+      },
+      {
+        "label": "School User Defined 6",
+        "key": "scholl_user_defined_6",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 730
+      },
+      {
+        "label": "Current Date",
+        "key": "current_date",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 730
+      }
+    ]
+  },
+  "addFields": {
+    "62b4145c3fd6fa779848acb6": [
+      {
+        "label": "First Name",
+        "key": "first_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 51.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Middle Name",
+        "key": "middle_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 360,
+        "y": 51.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Last Name",
+        "key": "last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 620,
+        "y": 51.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Email",
+        "key": "email",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 121.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Title",
+        "key": "title",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 365,
+        "y": 121.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Address",
+        "key": "address",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 620,
+        "y": 121.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Phone Number",
+        "key": "phone_number",
+        "input_type": "PHONE_COUNTRY_CODE",
+        "inputType": "PHONE_COUNTRY_CODE",
+        "width": 300,
+        "height": 70,
+        "x": 365,
+        "y": 191.8000030517578,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "defaultCountry": "US"
+      },
+      {
+        "label": "Name",
+        "key": "name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 191.8000030517578,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03de": [
+      {
+        "input_type": "SINGLE_LINE_CONTENT",
+        "inputType": "SINGLE_LINE_CONTENT",
+        "width": 540,
+        "height": 40,
+        "x": 10,
+        "y": 5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "content": "Add Other Education",
+        "styles": {
+          "label_color": "rgba(0, 0, 0, 1)",
+          "font": {
+            "name": "Helvetica",
+            "size": 16,
+            "style": 1,
+            "color": "#000000",
+            "font_size": 22
+          },
+          "_id": "655cb907016e0c285fad3882",
+          "line_size": 1,
+          "line_color": "#000000",
+          "background": "rgba(132, 187, 245, 1)",
+          "border_type": "",
+          "border_size": 7,
+          "border_color": "rgba(132, 187, 245, 1)"
+        }
+      },
+      {
+        "label": "Education Type",
+        "key": "education_type",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 460,
+        "height": 70,
+        "x": 10,
+        "y": 55,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "ATB",
+          "College",
+          "GED",
+          "High School",
+          "Junior School",
+          "Misc",
+          "Other",
+          "Vocational School"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "School Name",
+        "key": "school_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 605,
+        "height": 70,
+        "x": 585,
+        "y": 55,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Graduated Date",
+        "key": "graduated_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 120,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Address",
+        "key": "address",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 275,
+        "height": 70,
+        "x": 582.5,
+        "y": 120,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Address 2nd Line",
+        "key": "address_2nd_line",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 315,
+        "height": 70,
+        "x": 875,
+        "y": 120,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Graduated",
+        "key": "graduated",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 220,
+        "height": 35,
+        "x": 7.5,
+        "y": 140,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcript Requested",
+        "key": "transcript_requested",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 215,
+        "height": 40,
+        "x": 10,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcript Requested Date",
+        "key": "transcript_requested_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "City",
+        "key": "city",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 185,
+        "height": 70,
+        "x": 585,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "State",
+        "key": "state",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 205,
+        "height": 65,
+        "x": 780,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01cb",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d5#state_name"
+        ]
+      },
+      {
+        "label": "Zip",
+        "key": "zip",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 990,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcript Received Date",
+        "key": "transcript_received_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School Phone",
+        "key": "school_phone",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 260,
+        "height": 70,
+        "x": 585,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School Fax",
+        "key": "school_fax",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 320,
+        "height": 70,
+        "x": 855,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcript Received",
+        "key": "transcript_received",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 215,
+        "height": 45,
+        "x": 10,
+        "y": 255,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Comments",
+        "key": "comments",
+        "input_type": "MULTI_LINE_TEXT",
+        "inputType": "MULTI_LINE_TEXT",
+        "width": 1185,
+        "height": 110,
+        "x": 10,
+        "y": 315,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03e5": [
+      {
+        "label": "Driver's License",
+        "key": "drivers_license",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 11,
+        "y": 5.711803436279297,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Social Security Card",
+        "key": "social_security_card",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 450,
+        "y": 5.711803436279297,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Official High School transcript or GED certificate",
+        "key": "official_high_school_transcript_or_ged_certificate",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 11,
+        "y": 125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Official College transcript(s)",
+        "key": "official_college_transcripts",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 450,
+        "y": 125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Evaluation document(s) of foreign transcripts, high school, or college",
+        "key": "evaluation_documents_of_foreign_transcripts_high_school_or_college",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 840,
+        "height": 75,
+        "x": 11,
+        "y": 245,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03f4": [
+      {
+        "label": "Student ID",
+        "key": "student_id",
+        "input_type": "AUTO_INCREMENT_NUMBER",
+        "inputType": "AUTO_INCREMENT_NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "auto_increment_prefix": "EVCC-",
+        "auto_increment_starting_number": 1
+      },
+      {
+        "label": "Paternal Last Name",
+        "key": "paternal_last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Maternal Last Name",
+        "key": "maternal_last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Photo",
+        "key": "photo",
+        "input_type": "IMAGE",
+        "inputType": "IMAGE",
+        "width": 200,
+        "height": 205,
+        "x": 840,
+        "y": 75,
+        "properties": {
+          "hideLabel": true,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "accept": "image/*"
+      },
+      {
+        "label": "Gender",
+        "key": "gender",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Male",
+          "Female",
+          "Other",
+          "Unknown"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Date of Birth",
+        "key": "date_of_birth",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Age",
+        "key": "age",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Place of Birth",
+        "key": "place_of_birth",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Marital Status",
+        "key": "marital_status",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Divorced or Widowed",
+          "Married or Remarried",
+          "Seperated",
+          "Single",
+          "Unknown"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Ethnicity",
+        "key": "ethnicity",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "HIspanic/Latino",
+          "American Indian or Alaska Native",
+          "Asian",
+          "Black or African American",
+          "Native Hawaiian or Other Pacific Islander\nWhite",
+          "U.S. Non Resident",
+          "Race and Ethnicity Unknown",
+          "White"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Country/Citizen",
+        "key": "country_citizen",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01b1",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03b5#country_name"
+        ]
+      },
+      {
+        "label": "Citizenship",
+        "key": "citizenship",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Eligible Non Citizen",
+          "Not Eligible",
+          "Not Set",
+          "US Citizen or (US National)"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "SSN",
+        "key": "ssn",
+        "input_type": "MASKED",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 220,
+        "height": 60,
+        "x": 770,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "SSN Verified",
+        "key": "ssn_verified",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 115,
+        "height": 15,
+        "x": 1000,
+        "y": 352.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Drivers License",
+        "key": "drivers_license",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Driver License State",
+        "key": "driver_license_state",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01cb",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d5#state_name"
+        ]
+      },
+      {
+        "label": "State of Residency",
+        "key": "state_of_residency",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01cb",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d5#state_name"
+        ]
+      },
+      {
+        "label": "FERPA Block",
+        "key": "ferpa_block",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Badge ID",
+        "key": "badge_id",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Previous College",
+        "key": "previous_college",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Prev Certifications/Licenses",
+        "key": "prev_certifications_licenses",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "High School GPA",
+        "key": "high_school_gpa",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Laptop",
+        "key": "laptop",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "School User Defined 3",
+        "key": "scholl_user_defined_3",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 650,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School User Defined 4",
+        "key": "scholl_user_defined_5_duplicate_1",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 650,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School User Defined 5",
+        "key": "scholl_user_defined_5",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 650,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School User Defined 6",
+        "key": "scholl_user_defined_6",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 730,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Current Date",
+        "key": "current_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 730,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ]
+  }
+}

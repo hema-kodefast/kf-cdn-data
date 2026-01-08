@@ -1,0 +1,725 @@
+{
+  "columnFields": {
+    "695d0fcf2a9f5800129d019b": {
+      "success": true,
+      "data": [
+        {
+          "label": "Campus",
+          "id": "campus",
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "type": "ENTITY",
+          "width": 161
+        },
+        {
+          "label": "Begin Date",
+          "id": "begin_date",
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "type": "DATE",
+          "width": 175
+        },
+        {
+          "label": "End Date",
+          "id": "end_date",
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "type": "DATE",
+          "width": 160
+        },
+        {
+          "label": "Term Group",
+          "id": "term_group",
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "type": "SINGLE_LINE_TEXT",
+          "width": 237
+        },
+        {
+          "label": "Allow Online Enrollment",
+          "id": "allow_online_enrollment",
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "type": "SELECT",
+          "key": "allow_online_enrollment",
+          "input_type": "SELECT"
+        },
+        {
+          "label": "LMS Active",
+          "id": "lms_active",
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "type": "SELECT",
+          "key": "lms_active",
+          "input_type": "SELECT"
+        },
+        {
+          "label": "Is Active?",
+          "id": "is_active",
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "type": "SELECT",
+          "key": "is_active",
+          "input_type": "SELECT"
+        },
+        {
+          "label": "Term Description",
+          "id": "term_description",
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "type": "MULTI_LINE_TEXT",
+          "key": "term_description",
+          "input_type": "MULTI_LINE_TEXT"
+        }
+      ]
+    },
+    "695d0fcf2a9f5800129d01a2": {
+      "success": true,
+      "data": [
+        {
+          "label": "Room",
+          "id": "room",
+          "template_id": "695d0fcf2a9f5800129d03d7",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "room",
+          "input_type": "SINGLE_LINE_TEXT",
+          "width": 142
+        },
+        {
+          "label": "Room Description",
+          "id": "room_description",
+          "template_id": "695d0fcf2a9f5800129d03d7",
+          "type": "MULTI_LINE_TEXT"
+        },
+        {
+          "label": "Room Size",
+          "id": "class_size",
+          "template_id": "695d0fcf2a9f5800129d03d7",
+          "type": "SINGLE_LINE_TEXT",
+          "width": 170
+        },
+        {
+          "label": "Is Active?",
+          "id": "is_active",
+          "template_id": "695d0fcf2a9f5800129d03d7",
+          "type": "SELECT",
+          "width": 185
+        },
+        {
+          "label": "Campus",
+          "id": "campus",
+          "template_id": "695d0fcf2a9f5800129d03d7",
+          "type": "ENTITY",
+          "key": "campus",
+          "input_type": "ENTITY"
+        }
+      ]
+    },
+    "695d0fcf2a9f5800129d01a3": {
+      "success": true,
+      "data": [
+        {
+          "label": "Campus",
+          "id": "campus",
+          "template_id": "695d0fcf2a9f5800129d03a0",
+          "type": "ENTITY",
+          "key": "campus",
+          "input_type": "ENTITY",
+          "width": 132
+        },
+        {
+          "label": "Course Name",
+          "id": "course_name",
+          "template_id": "695d0fcf2a9f5800129d03a0",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "course_name",
+          "input_type": "SINGLE_LINE_TEXT"
+        },
+        {
+          "label": "Course Code",
+          "id": "course_code",
+          "template_id": "695d0fcf2a9f5800129d03a0",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "course_code",
+          "input_type": "SINGLE_LINE_TEXT",
+          "width": 212.91319274902344
+        },
+        {
+          "label": "Units",
+          "id": "units",
+          "template_id": "695d0fcf2a9f5800129d03a0",
+          "type": "NUMBER",
+          "key": "units",
+          "input_type": "NUMBER",
+          "width": 132
+        },
+        {
+          "label": "Is Active?",
+          "id": "active",
+          "template_id": "695d0fcf2a9f5800129d03a0",
+          "type": "SELECT",
+          "key": "active",
+          "input_type": "SELECT",
+          "width": 204
+        }
+      ]
+    },
+    "695d0fcf2a9f5800129d01ca": {
+      "success": true,
+      "data": [
+        {
+          "label": "Name",
+          "id": "name",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "name",
+          "input_type": "SINGLE_LINE_TEXT"
+        },
+        {
+          "label": "Email",
+          "id": "email",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "email",
+          "input_type": "SINGLE_LINE_TEXT"
+        },
+        {
+          "label": "Title",
+          "id": "title",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "title",
+          "input_type": "SINGLE_LINE_TEXT"
+        },
+        {
+          "label": "Phone Number",
+          "id": "phone_number",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "PHONE_COUNTRY_CODE",
+          "key": "phone_number",
+          "input_type": "PHONE_COUNTRY_CODE"
+        },
+        {
+          "label": "First Name",
+          "id": "first_name",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "first_name",
+          "input_type": "SINGLE_LINE_TEXT"
+        },
+        {
+          "label": "Middle Name",
+          "id": "middle_name",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "middle_name",
+          "input_type": "SINGLE_LINE_TEXT"
+        },
+        {
+          "label": "Last Name",
+          "id": "last_name",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "last_name",
+          "input_type": "SINGLE_LINE_TEXT"
+        },
+        {
+          "label": "Address",
+          "id": "address",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "address",
+          "input_type": "SINGLE_LINE_TEXT"
+        }
+      ]
+    },
+    "695d0fcf2a9f5800129d01da": {
+      "success": true,
+      "data": [
+        {
+          "label": "Name",
+          "id": "name",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "name",
+          "input_type": "SINGLE_LINE_TEXT",
+          "width": 146.1999969482422
+        },
+        {
+          "label": "Student ID",
+          "id": "student_id",
+          "template_id": "695d0fcf2a9f5800129d03f4",
+          "type": "AUTO_INCREMENT_NUMBER",
+          "key": "student_id",
+          "input_type": "AUTO_INCREMENT_NUMBER",
+          "width": 129
+        },
+        {
+          "label": "Email",
+          "id": "email",
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "type": "SINGLE_LINE_TEXT",
+          "key": "email",
+          "input_type": "SINGLE_LINE_TEXT",
+          "width": 184.19998168945312
+        },
+        {
+          "label": "Term",
+          "id": "term",
+          "template_id": "695d0fcf2a9f5800129d0421",
+          "type": "ENTITY",
+          "key": "term",
+          "input_type": "ENTITY"
+        },
+        {
+          "label": "Program",
+          "id": "program",
+          "template_id": "695d0fcf2a9f5800129d0421",
+          "type": "ENTITY",
+          "key": "program",
+          "input_type": "ENTITY",
+          "width": 160
+        },
+        {
+          "label": "Status",
+          "id": "status",
+          "template_id": "695d0fcf2a9f5800129d0421",
+          "type": "SELECT",
+          "key": "status",
+          "input_type": "SELECT",
+          "width": 97.20001220703125
+        },
+        {
+          "label": "EC",
+          "id": "ec",
+          "template_id": "695d0fcf2a9f5800129d0421",
+          "type": "NUMBER",
+          "key": "ec",
+          "input_type": "NUMBER",
+          "width": 99.39993286132812
+        }
+      ]
+    }
+  },
+  "entityInfo": {
+    "695d0fcf2a9f5800129d019b": {
+      "templates": [
+        {
+          "template_id": "695d0fcf2a9f5800129d03a2",
+          "name": "Term",
+          "type": "CONFIGURABLE"
+        }
+      ],
+      "entity": {
+        "name": "Term"
+      }
+    },
+    "695d0fcf2a9f5800129d01a2": {
+      "templates": [
+        {
+          "template_id": "695d0fcf2a9f5800129d03d7",
+          "name": "Room",
+          "type": "CONFIGURABLE"
+        }
+      ],
+      "entity": {
+        "name": "Room"
+      }
+    },
+    "695d0fcf2a9f5800129d01a3": {
+      "templates": [
+        {
+          "template_id": "695d0fcf2a9f5800129d039e",
+          "name": "Course Details",
+          "type": "CONFIGURABLE"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d03a0",
+          "name": "Courses",
+          "type": "CONFIGURABLE"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d03b6",
+          "name": "Course Fees",
+          "type": "CONFIGURABLE"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d03d8",
+          "name": "Grade Book",
+          "type": "CONFIGURABLE"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d03d9",
+          "name": "Default Schedule",
+          "type": "CONFIGURABLE"
+        }
+      ],
+      "entity": {
+        "name": "Courses"
+      }
+    },
+    "695d0fcf2a9f5800129d01ca": {
+      "templates": [
+        {
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "name": "Contact details",
+          "type": "STANDARD"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d03ab",
+          "name": "Employee Basic Information",
+          "type": "CONFIGURABLE"
+        }
+      ],
+      "entity": {
+        "name": "Instructor"
+      }
+    },
+    "695d0fcf2a9f5800129d01da": {
+      "templates": [
+        {
+          "template_id": "62b4145c3fd6fa779848acb6",
+          "name": "Contact details",
+          "type": "STANDARD"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d03de",
+          "name": "Other Education",
+          "type": "CONFIGURABLE"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d03e5",
+          "name": "Documents",
+          "type": "CONFIGURABLE"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d03f4",
+          "name": "Registered Student Info",
+          "type": "CONFIGURABLE"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d0419",
+          "name": "Student Reports",
+          "type": "CONFIGURABLE"
+        },
+        {
+          "template_id": "695d0fcf2a9f5800129d0421",
+          "name": "Enrollment(Registrar)",
+          "type": "CONFIGURABLE"
+        }
+      ],
+      "entity": {
+        "name": "Registrar SIS"
+      }
+    }
+  },
+  "entityRelationships": {
+    "695d0fcf2a9f5800129d01da": [
+      {
+        "child_relation_title": "Student",
+        "parent_relation_title": "LOA",
+        "parent_entity_id": "695d0fcf2a9f5800129d01d4"
+      },
+      {
+        "child_relation_title": "Student",
+        "parent_relation_title": "Probation",
+        "parent_entity_id": "695d0fcf2a9f5800129d01d0"
+      },
+      {
+        "child_relation_title": "Student ID",
+        "parent_relation_title": "Attendance",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e0"
+      },
+      {
+        "child_relation_title": "Student Id",
+        "parent_relation_title": "Academic Progress",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e7"
+      },
+      {
+        "child_relation_title": "Registrar",
+        "parent_relation_title": "Ledger",
+        "parent_entity_id": "695d0fcf2a9f5800129d01ea"
+      },
+      {
+        "child_relation_title": "Student Name",
+        "parent_relation_title": "Final Grade",
+        "parent_entity_id": "695d0fcf2a9f5800129d01df"
+      },
+      {
+        "child_relation_title": "Student Information System(SIS)",
+        "parent_relation_title": "Course Offering",
+        "parent_entity_id": "695d0fcf2a9f5800129d01ba"
+      },
+      {
+        "child_relation_title": "Student Information System(SIS)",
+        "parent_relation_title": "Enrollment Tasks",
+        "parent_entity_id": "695d0fcf2a9f5800129d01dc"
+      },
+      {
+        "child_relation_title": "Student Information System(SIS)",
+        "parent_relation_title": "Notes",
+        "parent_entity_id": "695d0fcf2a9f5800129d01ce"
+      },
+      {
+        "child_relation_title": "Student Information System(SIS)",
+        "parent_relation_title": "Events",
+        "parent_entity_id": "695d0fcf2a9f5800129d01cf"
+      },
+      {
+        "child_relation_title": "Student",
+        "parent_relation_title": "Transfer Credit",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f4"
+      },
+      {
+        "child_relation_title": "Student Name",
+        "parent_relation_title": "Disbursements",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e9"
+      },
+      {
+        "child_relation_title": "Student ID",
+        "parent_relation_title": "Enrollment Documents",
+        "parent_entity_id": "695d0fcf2a9f5800129d01dd"
+      },
+      {
+        "child_relation_title": "Student Name",
+        "parent_relation_title": "Grade Change Request Form",
+        "parent_entity_id": "695d0fcf2a9f5800129d01fa"
+      },
+      {
+        "child_relation_title": "Student Name",
+        "parent_relation_title": "Attendance Regularization",
+        "parent_entity_id": "695d0fcf2a9f5800129d01fb"
+      },
+      {
+        "child_relation_title": "Student Name",
+        "parent_relation_title": "Bulk Ledger Posting",
+        "parent_entity_id": "695d0fcf2a9f5800129d01fc"
+      },
+      {
+        "child_relation_title": "Student",
+        "parent_relation_title": "Enrollment - Registrar",
+        "parent_entity_id": "695d0fcf2a9f5800129d01db"
+      },
+      {
+        "child_relation_title": "Student Name",
+        "parent_relation_title": "Student Fee Estimate",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e8"
+      }
+    ],
+    "695d0fcf2a9f5800129d01a3": [
+      {
+        "child_relation_title": "Course",
+        "parent_relation_title": "Course Offering",
+        "parent_entity_id": "695d0fcf2a9f5800129d01ba"
+      },
+      {
+        "child_relation_title": "Courses",
+        "parent_relation_title": "Program",
+        "parent_entity_id": "695d0fcf2a9f5800129d01c5"
+      },
+      {
+        "child_relation_title": "Course",
+        "parent_relation_title": "Schedule",
+        "parent_entity_id": "695d0fcf2a9f5800129d01d7"
+      },
+      {
+        "child_relation_title": "Course",
+        "parent_relation_title": "Add Final Grade",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e1"
+      },
+      {
+        "child_relation_title": "Course By Term",
+        "parent_relation_title": "Attendance - By Scheduled Class Meeting",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e2"
+      },
+      {
+        "child_relation_title": "Course",
+        "parent_relation_title": "Final Grade",
+        "parent_entity_id": "695d0fcf2a9f5800129d01df"
+      },
+      {
+        "child_relation_title": "Course",
+        "parent_relation_title": "Grade Posting For instructor",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f2"
+      },
+      {
+        "child_relation_title": "Course",
+        "parent_relation_title": "Attendance posting  instructor(Application Side)",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f1"
+      },
+      {
+        "child_relation_title": "Equivalent Course",
+        "parent_relation_title": "Transfer Credit",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f4"
+      },
+      {
+        "child_relation_title": "Course",
+        "parent_relation_title": "Create Schedule",
+        "parent_entity_id": "695d0fcf2a9f5800129d01eb"
+      }
+    ],
+    "695d0fcf2a9f5800129d019b": [
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Course Progress",
+        "parent_entity_id": "695d0fcf2a9f5800129d01df"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Add Final Grade",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e1"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Enrollment",
+        "parent_entity_id": "695d0fcf2a9f5800129d01db"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Admissions",
+        "parent_entity_id": "695d0fcf2a9f5800129d01bf"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Course Offering",
+        "parent_entity_id": "695d0fcf2a9f5800129d01ba"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Create Schedule",
+        "parent_entity_id": "695d0fcf2a9f5800129d01eb"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Grade Posting For instructor",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f2"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Attendance Entry",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e2"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Attendance posting  instructor(Application Side)",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f1"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Disbursements",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e9"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Course Offering - Schedule",
+        "parent_entity_id": "695d0fcf2a9f5800129d01d7"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Registrar SIS",
+        "parent_entity_id": "695d0fcf2a9f5800129d01da"
+      },
+      {
+        "child_relation_title": "Term",
+        "parent_relation_title": "Estimated Fee",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e8"
+      },
+      {
+        "child_relation_title": "First Term Date",
+        "parent_relation_title": "Tuition Batch",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f7"
+      }
+    ],
+    "695d0fcf2a9f5800129d01ca": [
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Course Offering",
+        "parent_entity_id": "695d0fcf2a9f5800129d01ba"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Schedule",
+        "parent_entity_id": "695d0fcf2a9f5800129d01d7"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Grade Posting For instructor",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f2"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Attendance posting  instructor(Application Side)",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f1"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Final Grade",
+        "parent_entity_id": "695d0fcf2a9f5800129d01df"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Attendance",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e0"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Non Schedule -Ins",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f9"
+      },
+      {
+        "child_relation_title": "Instructor Name",
+        "parent_relation_title": "Grade Change Request Form",
+        "parent_entity_id": "695d0fcf2a9f5800129d01fa"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Grade Posting",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e1"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Attendance Regularization",
+        "parent_entity_id": "695d0fcf2a9f5800129d01fb"
+      },
+      {
+        "child_relation_title": "Instructor",
+        "parent_relation_title": "Attendance Entry - Scheduled",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e2"
+      },
+      {
+        "child_relation_title": "Instructor Name",
+        "parent_relation_title": "Create Schedule",
+        "parent_entity_id": "695d0fcf2a9f5800129d01eb"
+      }
+    ],
+    "695d0fcf2a9f5800129d01a2": [
+      {
+        "child_relation_title": "Room",
+        "parent_relation_title": "Course Offering",
+        "parent_entity_id": "695d0fcf2a9f5800129d01ba"
+      },
+      {
+        "child_relation_title": "Room",
+        "parent_relation_title": "Schedule",
+        "parent_entity_id": "695d0fcf2a9f5800129d01d7"
+      },
+      {
+        "child_relation_title": "Room",
+        "parent_relation_title": "Courses",
+        "parent_entity_id": "695d0fcf2a9f5800129d01a3"
+      },
+      {
+        "child_relation_title": "Room No",
+        "parent_relation_title": "Create Schedule",
+        "parent_entity_id": "695d0fcf2a9f5800129d01eb"
+      },
+      {
+        "child_relation_title": "Room",
+        "parent_relation_title": "Grade Posting",
+        "parent_entity_id": "695d0fcf2a9f5800129d01e1"
+      },
+      {
+        "child_relation_title": "Room",
+        "parent_relation_title": "Grade Posting For instructor",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f2"
+      },
+      {
+        "child_relation_title": "Room No",
+        "parent_relation_title": "Non Schedule -Ins",
+        "parent_entity_id": "695d0fcf2a9f5800129d01f9"
+      }
+    ]
+  }
+}
