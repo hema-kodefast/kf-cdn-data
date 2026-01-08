@@ -1,0 +1,5857 @@
+{
+  "view_fields": {
+    "62b4145c3fd6fa779848acb6": [
+      {
+        "label": "First Name",
+        "key": "first_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 51.80000305175781
+      },
+      {
+        "label": "Middle Name",
+        "key": "middle_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 360,
+        "y": 51.80000305175781
+      },
+      {
+        "label": "Last Name",
+        "key": "last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 620,
+        "y": 51.80000305175781
+      },
+      {
+        "label": "Email",
+        "key": "email",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 121.80000305175781
+      },
+      {
+        "label": "Title",
+        "key": "title",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 365,
+        "y": 121.80000305175781
+      },
+      {
+        "label": "Address",
+        "key": "address",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 620,
+        "y": 121.80000305175781
+      },
+      {
+        "label": "Phone Number",
+        "key": "phone_number",
+        "input_type": "PHONE_COUNTRY_CODE",
+        "width": 300,
+        "height": 70,
+        "x": 365,
+        "y": 191.8000030517578
+      },
+      {
+        "label": "Name",
+        "key": "name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 191.8000030517578
+      }
+    ],
+    "695d0fcf2a9f5800129d039e": [
+      {
+        "label": "Prep Hours",
+        "key": "prep_hours",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Max Class Size",
+        "key": "max_class_size",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 390,
+        "y": 10
+      },
+      {
+        "label": "Default Attendance Type",
+        "key": "default_attendance_type",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 55,
+        "x": 770,
+        "y": 10
+      },
+      {
+        "label": "LMS Course Template",
+        "key": "lms_course_template",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 55,
+        "x": 770,
+        "y": 90
+      },
+      {
+        "label": "Attendance Code",
+        "key": "attendance_code",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 50,
+        "x": 10,
+        "y": 95
+      },
+      {
+        "label": "External ID",
+        "key": "external_id",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 55,
+        "x": 390,
+        "y": 90
+      },
+      {
+        "label": "Full Course Description",
+        "key": "full_course_description",
+        "input_type": "MULTI_LINE_TEXT",
+        "width": 1100,
+        "height": 110,
+        "x": 10,
+        "y": 170
+      }
+    ],
+    "695d0fcf2a9f5800129d03a0": [
+      {
+        "label": "Course Code",
+        "key": "course_code",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Units",
+        "key": "units",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 390,
+        "y": 10
+      },
+      {
+        "label": "Transcript Code",
+        "key": "transcript_code",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 55,
+        "x": 770,
+        "y": 10
+      },
+      {
+        "label": "Course Name",
+        "key": "course_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 90
+      },
+      {
+        "label": "Is Active?",
+        "key": "active",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 90
+      },
+      {
+        "label": "FA Units",
+        "key": "fa_units",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 90
+      },
+      {
+        "label": "Hours",
+        "key": "hours",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 390,
+        "y": 167.5
+      },
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 50,
+        "x": 10,
+        "y": 170
+      }
+    ],
+    "695d0fcf2a9f5800129d03a2": [
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Term Group",
+        "key": "term_group",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 410,
+        "y": 7.5
+      },
+      {
+        "label": "Begin Date",
+        "key": "begin_date",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 90
+      },
+      {
+        "label": "End Date",
+        "key": "end_date",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 55,
+        "x": 410,
+        "y": 90
+      },
+      {
+        "label": "Allow Online Enrollment",
+        "key": "allow_online_enrollment",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 55,
+        "x": 410,
+        "y": 170
+      },
+      {
+        "label": "LMS Active",
+        "key": "lms_active",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 55,
+        "x": 410,
+        "y": 250
+      },
+      {
+        "label": "Is Active?",
+        "key": "is_active",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 250
+      },
+      {
+        "label": "OLD DSIS ID",
+        "key": "old_dsis_id",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 170
+      },
+      {
+        "label": "Term Description",
+        "key": "term_description",
+        "input_type": "MULTI_LINE_TEXT",
+        "width": 720,
+        "height": 100,
+        "x": 10,
+        "y": 330
+      }
+    ],
+    "695d0fcf2a9f5800129d03ab": [
+      {
+        "label": "Employee ID",
+        "key": "employee_id",
+        "input_type": "AUTO_INCREMENT_NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 0
+      },
+      {
+        "label": "Photo",
+        "key": "photo",
+        "input_type": "IMAGE",
+        "width": 170,
+        "height": 175,
+        "x": 855,
+        "y": 10
+      },
+      {
+        "label": "Prefix",
+        "key": "prefix",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 90
+      },
+      {
+        "label": "DOB",
+        "key": "dob",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 90
+      },
+      {
+        "label": "Gender",
+        "key": "gender",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 65,
+        "x": 10,
+        "y": 170
+      },
+      {
+        "label": "Ethnicity",
+        "key": "ethnicity",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 65,
+        "x": 390,
+        "y": 170
+      },
+      {
+        "label": "Home Contact info",
+        "key": "home_contact_info",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 250
+      },
+      {
+        "label": "Date Hired",
+        "key": "date_hired",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 255
+      },
+      {
+        "label": "Work Contact Info",
+        "key": "work_contact_info",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 250
+      },
+      {
+        "label": "Department",
+        "key": "department",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 330
+      },
+      {
+        "label": "Date Terminated",
+        "key": "date_terminated",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 330
+      },
+      {
+        "label": "Supervisor",
+        "key": "supervisor",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 330
+      },
+      {
+        "label": "SSN",
+        "key": "ssn",
+        "input_type": "MASKED",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 410
+      },
+      {
+        "label": "Eligible for Rehire",
+        "key": "eligible_for_rehire",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 410
+      },
+      {
+        "label": "Network ID",
+        "key": "network_id",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 410
+      },
+      {
+        "label": "Marital Status",
+        "key": "marital_status",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 490
+      },
+      {
+        "label": "Full/Part Time",
+        "key": "full_part_time",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 490
+      },
+      {
+        "label": "SOC Code",
+        "key": "soc_code",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 490
+      },
+      {
+        "label": "Working Days",
+        "key": "working_days",
+        "input_type": "WEEKDAYS",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 569.5999984741211
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time",
+        "input_type": "TIME",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 570
+      },
+      {
+        "label": "End Time",
+        "key": "end_time",
+        "input_type": "TIME",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 570
+      }
+    ],
+    "695d0fcf2a9f5800129d03b6": [
+      {
+        "label": "Course Fees",
+        "key": "course_fees",
+        "input_type": "DATA_TABLE",
+        "width": 1160,
+        "height": 170,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Fees Amount",
+        "key": "fees_amount",
+        "input_type": "AGGREGATE_FUNCTION",
+        "width": 280,
+        "height": 70,
+        "x": 10,
+        "y": 190
+      },
+      {
+        "label": "School Cost",
+        "key": "school_cost",
+        "input_type": "AGGREGATE_FUNCTION",
+        "width": 280,
+        "height": 70,
+        "x": 330,
+        "y": 190
+      }
+    ],
+    "695d0fcf2a9f5800129d03d7": [
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 7.5
+      },
+      {
+        "label": "Room",
+        "key": "room",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 65,
+        "x": 390,
+        "y": 5
+      },
+      {
+        "label": "Room Size",
+        "key": "class_size",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 70,
+        "x": 10,
+        "y": 90
+      },
+      {
+        "label": "Is Active?",
+        "key": "is_active",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 70,
+        "x": 390,
+        "y": 90
+      },
+      {
+        "label": "Room Description",
+        "key": "room_description",
+        "input_type": "MULTI_LINE_TEXT",
+        "width": 720,
+        "height": 100,
+        "x": 10,
+        "y": 170
+      }
+    ],
+    "695d0fcf2a9f5800129d03d8": [
+      {
+        "key": "single_line_content",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "width": 1190,
+        "height": 40,
+        "x": 10,
+        "y": 25
+      },
+      {
+        "label": "Grade Book",
+        "key": "grade_book",
+        "input_type": "DATA_TABLE",
+        "width": 1180,
+        "height": 145,
+        "x": 15,
+        "y": 88.0078125
+      },
+      {
+        "label": "Weighted Points",
+        "key": "weighted_points",
+        "input_type": "AGGREGATE_FUNCTION",
+        "width": 170,
+        "height": 70,
+        "x": 1030,
+        "y": 250
+      },
+      {
+        "label": "Weight",
+        "key": "weight",
+        "input_type": "AGGREGATE_FUNCTION",
+        "width": 180,
+        "height": 70,
+        "x": 830,
+        "y": 255
+      },
+      {
+        "label": "Points",
+        "key": "points",
+        "input_type": "AGGREGATE_FUNCTION",
+        "width": 195,
+        "height": 70,
+        "x": 620,
+        "y": 260
+      }
+    ],
+    "695d0fcf2a9f5800129d03d9": [
+      {
+        "key": "single_line_content",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "width": 1190,
+        "height": 40,
+        "x": 15,
+        "y": 5
+      },
+      {
+        "label": "Session",
+        "key": "session",
+        "input_type": "ENTITY",
+        "width": 400,
+        "height": 60,
+        "x": 10,
+        "y": 50
+      },
+      {
+        "label": "Included Days",
+        "key": "included_days",
+        "input_type": "WEEKDAYS",
+        "width": 310,
+        "height": 60,
+        "x": 430,
+        "y": 50
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 130
+      },
+      {
+        "label": "Hours",
+        "key": "hours",
+        "input_type": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 127.5
+      },
+      {
+        "label": "End Time",
+        "key": "end_time",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 130
+      },
+      {
+        "label": "Room",
+        "key": "room",
+        "input_type": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 130
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type",
+        "input_type": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 130
+      },
+      {
+        "label": "Sunday",
+        "key": "sunday",
+        "input_type": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 135
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 195
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1",
+        "input_type": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 195
+      },
+      {
+        "label": "Room",
+        "key": "room_1",
+        "input_type": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 200
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1",
+        "input_type": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 195
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 195.2578125
+      },
+      {
+        "label": "Monday",
+        "key": "monday",
+        "input_type": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 210
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1",
+        "input_type": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 275
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1",
+        "input_type": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 270
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 275
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 275
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1",
+        "input_type": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 270
+      },
+      {
+        "label": "Tuesday",
+        "key": "tuesday",
+        "input_type": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 292.5
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 356.2578125
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 356.2578125
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1_1",
+        "input_type": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 351.2578125
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1_1",
+        "input_type": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 356.2578125
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1_1",
+        "input_type": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 356.2578125
+      },
+      {
+        "label": "Wednesday",
+        "key": "wednesday",
+        "input_type": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 375
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 440
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 440
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1_1_1",
+        "input_type": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 440
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1_1_1",
+        "input_type": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 445
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1_1_1",
+        "input_type": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 440
+      },
+      {
+        "label": "Thursday",
+        "key": "thursday",
+        "input_type": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 450
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1_1_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 517.5
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1_1_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 517.5
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1_1_1_1",
+        "input_type": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 517.5
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1_1_1_1",
+        "input_type": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 522.5
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1_1_1_1",
+        "input_type": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 517.5
+      },
+      {
+        "label": "Friday",
+        "key": "friday",
+        "input_type": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 532.5
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1_1_1_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 600
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1_1_1_1_1",
+        "input_type": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 600
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1_1_1_1_1",
+        "input_type": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 600
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1_1_1_1_1",
+        "input_type": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 605
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1_1_1_1_1",
+        "input_type": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 600
+      },
+      {
+        "label": "Saturday",
+        "key": "saturday",
+        "input_type": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 615
+      }
+    ],
+    "695d0fcf2a9f5800129d03de": [
+      {
+        "input_type": "SINGLE_LINE_CONTENT",
+        "width": 540,
+        "height": 40,
+        "x": 10,
+        "y": 5
+      },
+      {
+        "label": "Education Type",
+        "key": "education_type",
+        "input_type": "SELECT",
+        "width": 460,
+        "height": 70,
+        "x": 10,
+        "y": 55
+      },
+      {
+        "label": "School Name",
+        "key": "school_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 605,
+        "height": 70,
+        "x": 585,
+        "y": 55
+      },
+      {
+        "label": "Graduated Date",
+        "key": "graduated_date",
+        "input_type": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 120
+      },
+      {
+        "label": "Address",
+        "key": "address",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 275,
+        "height": 70,
+        "x": 582.5,
+        "y": 120
+      },
+      {
+        "label": "Address 2nd Line",
+        "key": "address_2nd_line",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 315,
+        "height": 70,
+        "x": 875,
+        "y": 120
+      },
+      {
+        "label": "Graduated",
+        "key": "graduated",
+        "input_type": "CHECKBOX",
+        "width": 220,
+        "height": 35,
+        "x": 7.5,
+        "y": 140
+      },
+      {
+        "label": "Transcript Requested",
+        "key": "transcript_requested",
+        "input_type": "CHECKBOX",
+        "width": 215,
+        "height": 40,
+        "x": 10,
+        "y": 185
+      },
+      {
+        "label": "Transcript Requested Date",
+        "key": "transcript_requested_date",
+        "input_type": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 185
+      },
+      {
+        "label": "City",
+        "key": "city",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 185,
+        "height": 70,
+        "x": 585,
+        "y": 185
+      },
+      {
+        "label": "State",
+        "key": "state",
+        "input_type": "ENTITY",
+        "width": 205,
+        "height": 65,
+        "x": 780,
+        "y": 185
+      },
+      {
+        "label": "Zip",
+        "key": "zip",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 990,
+        "y": 185
+      },
+      {
+        "label": "Transcript Received Date",
+        "key": "transcript_received_date",
+        "input_type": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 250
+      },
+      {
+        "label": "School Phone",
+        "key": "school_phone",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 260,
+        "height": 70,
+        "x": 585,
+        "y": 250
+      },
+      {
+        "label": "School Fax",
+        "key": "school_fax",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 320,
+        "height": 70,
+        "x": 855,
+        "y": 250
+      },
+      {
+        "label": "Transcript Received",
+        "key": "transcript_received",
+        "input_type": "CHECKBOX",
+        "width": 215,
+        "height": 45,
+        "x": 10,
+        "y": 255
+      },
+      {
+        "label": "Comments",
+        "key": "comments",
+        "input_type": "MULTI_LINE_TEXT",
+        "width": 1185,
+        "height": 110,
+        "x": 10,
+        "y": 315
+      }
+    ],
+    "695d0fcf2a9f5800129d03e5": [
+      {
+        "label": "Driver's License",
+        "key": "drivers_license",
+        "input_type": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 11,
+        "y": 5.711803436279297
+      },
+      {
+        "label": "Social Security Card",
+        "key": "social_security_card",
+        "input_type": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 450,
+        "y": 5.711803436279297
+      },
+      {
+        "label": "Official High School transcript or GED certificate",
+        "key": "official_high_school_transcript_or_ged_certificate",
+        "input_type": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 11,
+        "y": 125
+      },
+      {
+        "label": "Official College transcript(s)",
+        "key": "official_college_transcripts",
+        "input_type": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 450,
+        "y": 125
+      },
+      {
+        "label": "Evaluation document(s) of foreign transcripts, high school, or college",
+        "key": "evaluation_documents_of_foreign_transcripts_high_school_or_college",
+        "input_type": "FILE",
+        "width": 840,
+        "height": 75,
+        "x": 11,
+        "y": 245
+      }
+    ],
+    "695d0fcf2a9f5800129d03f4": [
+      {
+        "label": "Student ID",
+        "key": "student_id",
+        "input_type": "AUTO_INCREMENT_NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Paternal Last Name",
+        "key": "paternal_last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 10
+      },
+      {
+        "label": "Maternal Last Name",
+        "key": "maternal_last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 10
+      },
+      {
+        "label": "Photo",
+        "key": "photo",
+        "input_type": "IMAGE",
+        "width": 200,
+        "height": 205,
+        "x": 840,
+        "y": 75
+      },
+      {
+        "label": "Gender",
+        "key": "gender",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 90
+      },
+      {
+        "label": "Date of Birth",
+        "key": "date_of_birth",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 90
+      },
+      {
+        "label": "Age",
+        "key": "age",
+        "input_type": "FORMULA",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 170
+      },
+      {
+        "label": "Place of Birth",
+        "key": "place_of_birth",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 170
+      },
+      {
+        "label": "Marital Status",
+        "key": "marital_status",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 250
+      },
+      {
+        "label": "Ethnicity",
+        "key": "ethnicity",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 250
+      },
+      {
+        "label": "Country/Citizen",
+        "key": "country_citizen",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 330
+      },
+      {
+        "label": "Citizenship",
+        "key": "citizenship",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 330
+      },
+      {
+        "label": "SSN",
+        "key": "ssn",
+        "input_type": "MASKED",
+        "width": 220,
+        "height": 60,
+        "x": 770,
+        "y": 330
+      },
+      {
+        "label": "SSN Verified",
+        "key": "ssn_verified",
+        "input_type": "CHECKBOX",
+        "width": 115,
+        "height": 15,
+        "x": 1000,
+        "y": 352.5
+      },
+      {
+        "label": "Drivers License",
+        "key": "drivers_license",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 410
+      },
+      {
+        "label": "Driver License State",
+        "key": "driver_license_state",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 410
+      },
+      {
+        "label": "State of Residency",
+        "key": "state_of_residency",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 410
+      },
+      {
+        "label": "FERPA Block",
+        "key": "ferpa_block",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 490
+      },
+      {
+        "label": "Badge ID",
+        "key": "badge_id",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 490
+      },
+      {
+        "label": "Previous College",
+        "key": "previous_college",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 490
+      },
+      {
+        "label": "Prev Certifications/Licenses",
+        "key": "prev_certifications_licenses",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 570
+      },
+      {
+        "label": "High School GPA",
+        "key": "high_school_gpa",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 570
+      },
+      {
+        "label": "Laptop",
+        "key": "laptop",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 570
+      },
+      {
+        "label": "School User Defined 3",
+        "key": "scholl_user_defined_3",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 650
+      },
+      {
+        "label": "School User Defined 4",
+        "key": "scholl_user_defined_5_duplicate_1",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 650
+      },
+      {
+        "label": "School User Defined 5",
+        "key": "scholl_user_defined_5",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 650
+      },
+      {
+        "label": "School User Defined 6",
+        "key": "scholl_user_defined_6",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 730
+      },
+      {
+        "label": "Current Date",
+        "key": "current_date",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 730
+      }
+    ],
+    "695d0fcf2a9f5800129d0419": [
+      {
+        "label": "Academic Calendar",
+        "key": "academic_calendar",
+        "input_type": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Attendance Analysis",
+        "key": "attendance_analysis",
+        "input_type": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 52
+      },
+      {
+        "label": "Attendance (Individual Student Record)",
+        "key": "attendance_individual_student_record",
+        "input_type": "ACTION_BUTTON",
+        "width": 285,
+        "height": 30,
+        "x": 10,
+        "y": 93
+      },
+      {
+        "label": "Attendance Incomplete",
+        "key": "attendance_incomplete",
+        "input_type": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 134
+      },
+      {
+        "label": "Attendance Make Up Hours",
+        "key": "attendance_make_up_hours",
+        "input_type": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 174
+      },
+      {
+        "label": "Attendance Tardy Hours",
+        "key": "attendance_tardy_hours",
+        "input_type": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 214
+      },
+      {
+        "label": "Student Schedules",
+        "key": "student_schedules",
+        "input_type": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 254
+      },
+      {
+        "label": "Transcripts",
+        "key": "transcripts",
+        "input_type": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 294
+      }
+    ],
+    "695d0fcf2a9f5800129d0421": [
+      {
+        "key": "single_line_content_1",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "width": 210,
+        "height": 30,
+        "x": 10,
+        "y": 10
+      },
+      {
+        "label": "Term",
+        "key": "term",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 50
+      },
+      {
+        "label": "Program",
+        "key": "program",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 50
+      },
+      {
+        "label": "Enrollment Code",
+        "key": "enrollment",
+        "input_type": "CONCATENATE",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 50
+      },
+      {
+        "label": "Status",
+        "key": "status",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 130
+      },
+      {
+        "label": "Status Date",
+        "key": "status_date",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 130
+      },
+      {
+        "label": "Session",
+        "key": "session",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 130
+      },
+      {
+        "label": "Original Enrollment Status",
+        "key": "full__part_time",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 210
+      },
+      {
+        "label": "Current Enrollment Status",
+        "key": "current_enrollment_status",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 210
+      },
+      {
+        "label": "Student Group",
+        "key": "student_group",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 210
+      },
+      {
+        "label": "Term Block",
+        "key": "term_block",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 290
+      },
+      {
+        "label": "Expected Graduate Date",
+        "key": "expected_graduate_date",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 290
+      },
+      {
+        "label": "Contract Signed Date",
+        "key": "lead_entry_date___time_1",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 290
+      },
+      {
+        "label": "Contract End Date",
+        "key": "lead_entry_date___time_1_1",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 370
+      },
+      {
+        "key": "single_line_content_1_1",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "width": 220,
+        "height": 20,
+        "x": 10,
+        "y": 450
+      },
+      {
+        "label": "1098T Reporting",
+        "key": "1098t_reporting",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 490
+      },
+      {
+        "label": "IPEDS Enrollment Status",
+        "key": "ipeds_enrollment_status",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 490
+      },
+      {
+        "label": "Funding",
+        "key": "funding",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 490
+      },
+      {
+        "label": "COE CPL Special",
+        "key": "coe_cpl_special",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 570
+      },
+      {
+        "key": "single_line_content_1_1_1",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "width": 220,
+        "height": 30,
+        "x": 10,
+        "y": 650
+      },
+      {
+        "label": "Lead Entry Date",
+        "key": "lead_entry_date___time",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 690
+      },
+      {
+        "label": "Admission Rep",
+        "key": "admission_reps",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 690
+      },
+      {
+        "label": "Lead Source",
+        "key": "lead_source",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 690
+      },
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 770
+      },
+      {
+        "label": "Location",
+        "key": "location",
+        "input_type": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 770
+      },
+      {
+        "key": "single_line_content_1_1_1_1",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "width": 220,
+        "height": 25,
+        "x": 10,
+        "y": 850
+      },
+      {
+        "label": "Board Status",
+        "key": "board_status",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 890
+      },
+      {
+        "label": "Course State",
+        "key": "course_state",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 890
+      },
+      {
+        "label": "Board Date",
+        "key": "board_date",
+        "input_type": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 890
+      },
+      {
+        "label": "Intended Licensure State",
+        "key": "intended_licensure_state",
+        "input_type": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 970
+      },
+      {
+        "label": "School Defined 1",
+        "key": "school_defined_1",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 970
+      },
+      {
+        "label": "School Defined 2",
+        "key": "school_defined_2",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 970
+      },
+      {
+        "label": "EC",
+        "key": "ec",
+        "input_type": "NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 1050
+      },
+      {
+        "label": "School Defined 3",
+        "key": "school_defined_3",
+        "input_type": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 1050
+      }
+    ]
+  },
+  "addFields": {
+    "62b4145c3fd6fa779848acb6": [
+      {
+        "label": "First Name",
+        "key": "first_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 51.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Middle Name",
+        "key": "middle_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 360,
+        "y": 51.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Last Name",
+        "key": "last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 620,
+        "y": 51.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Email",
+        "key": "email",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 121.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Title",
+        "key": "title",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 365,
+        "y": 121.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Address",
+        "key": "address",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 620,
+        "y": 121.80000305175781,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Phone Number",
+        "key": "phone_number",
+        "input_type": "PHONE_COUNTRY_CODE",
+        "inputType": "PHONE_COUNTRY_CODE",
+        "width": 300,
+        "height": 70,
+        "x": 365,
+        "y": 191.8000030517578,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "defaultCountry": "US"
+      },
+      {
+        "label": "Name",
+        "key": "name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 94,
+        "y": 191.8000030517578,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d039e": [
+      {
+        "label": "Prep Hours",
+        "key": "prep_hours",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Max Class Size",
+        "key": "max_class_size",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 390,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Default Attendance Type",
+        "key": "default_attendance_type",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 55,
+        "x": 770,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Credit",
+          "Hour",
+          "Individual",
+          "Open"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "LMS Course Template",
+        "key": "lms_course_template",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 55,
+        "x": 770,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Attendance Code",
+        "key": "attendance_code",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 50,
+        "x": 10,
+        "y": 95,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d0193",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d039a#code"
+        ]
+      },
+      {
+        "label": "External ID",
+        "key": "external_id",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 55,
+        "x": 390,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Full Course Description",
+        "key": "full_course_description",
+        "input_type": "MULTI_LINE_TEXT",
+        "inputType": "MULTI_LINE_TEXT",
+        "width": 1100,
+        "height": 110,
+        "x": 10,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03a0": [
+      {
+        "label": "Course Code",
+        "key": "course_code",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Units",
+        "key": "units",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 390,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Transcript Code",
+        "key": "transcript_code",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 55,
+        "x": 770,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Course Name",
+        "key": "course_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Is Active?",
+        "key": "active",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "default_value": "Active",
+        "options": [
+          "Active",
+          "Inactive"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "FA Units",
+        "key": "fa_units",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Hours",
+        "key": "hours",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 390,
+        "y": 167.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 50,
+        "x": 10,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d018e",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d0397#campus_name"
+        ]
+      }
+    ],
+    "695d0fcf2a9f5800129d03a2": [
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        },
+        "entity_id": "695d0fcf2a9f5800129d018e",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d0397#campus_name"
+        ]
+      },
+      {
+        "label": "Term Group",
+        "key": "term_group",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 410,
+        "y": 7.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Begin Date",
+        "key": "begin_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "End Date",
+        "key": "end_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 55,
+        "x": 410,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Allow Online Enrollment",
+        "key": "allow_online_enrollment",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 55,
+        "x": 410,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "default_value": "No",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "LMS Active",
+        "key": "lms_active",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 55,
+        "x": 410,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Is Active?",
+        "key": "is_active",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "default_value": "Active",
+        "options": [
+          "Active",
+          "Inactive"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "OLD DSIS ID",
+        "key": "old_dsis_id",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 55,
+        "x": 10,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Term Description",
+        "key": "term_description",
+        "input_type": "MULTI_LINE_TEXT",
+        "inputType": "MULTI_LINE_TEXT",
+        "width": 720,
+        "height": 100,
+        "x": 10,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03ab": [
+      {
+        "label": "Employee ID",
+        "key": "employee_id",
+        "input_type": "AUTO_INCREMENT_NUMBER",
+        "inputType": "AUTO_INCREMENT_NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "auto_increment_prefix": "EVCC-",
+        "auto_increment_starting_number": 1
+      },
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 0,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        },
+        "entity_id": "695d0fcf2a9f5800129d018e",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d0397#campus_name"
+        ]
+      },
+      {
+        "label": "Photo",
+        "key": "photo",
+        "input_type": "IMAGE",
+        "inputType": "IMAGE",
+        "width": 170,
+        "height": 175,
+        "x": 855,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "accept": "image/*"
+      },
+      {
+        "label": "Prefix",
+        "key": "prefix",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        },
+        "options": [
+          "Dr.",
+          "Mr.",
+          "Mrs.",
+          "Ms.",
+          "NA",
+          "Sir"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "DOB",
+        "key": "dob",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Gender",
+        "key": "gender",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 65,
+        "x": 10,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        },
+        "options": [
+          "Male",
+          "Female",
+          "Other",
+          "Unknown"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Ethnicity",
+        "key": "ethnicity",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 65,
+        "x": 390,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "HIspanic/Latino",
+          "American Indian or Alaska Native",
+          "Asian",
+          "Black or African American",
+          "Native Hawaiian or Other Pacific Islander\nWhite",
+          "U.S. Non Resident",
+          "Race and Ethnicity Unknown",
+          "White"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Home Contact info",
+        "key": "home_contact_info",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Date Hired",
+        "key": "date_hired",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 255,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Work Contact Info",
+        "key": "work_contact_info",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Department",
+        "key": "department",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d019c",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03c0#department_name"
+        ]
+      },
+      {
+        "label": "Date Terminated",
+        "key": "date_terminated",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Supervisor",
+        "key": "supervisor",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d019d",
+        "allow_multiple": false,
+        "primary_fields": [
+          "62b4145c3fd6fa779848acb6#name"
+        ]
+      },
+      {
+        "label": "SSN",
+        "key": "ssn",
+        "input_type": "MASKED",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Eligible for Rehire",
+        "key": "eligible_for_rehire",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Network ID",
+        "key": "network_id",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Marital Status",
+        "key": "marital_status",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Divorced or Widowed",
+          "Married or Remarried",
+          "Separated",
+          "Single",
+          "Unknown"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Full/Part Time",
+        "key": "full_part_time",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Full",
+          "Part"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "SOC Code",
+        "key": "soc_code",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01c1",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03a5#soc_code"
+        ]
+      },
+      {
+        "label": "Working Days",
+        "key": "working_days",
+        "input_type": "WEEKDAYS",
+        "inputType": "WEEKDAYS",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 569.5999984741211,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "End Time",
+        "key": "end_time",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03b6": [
+      {
+        "label": "Course Fees",
+        "key": "course_fees",
+        "input_type": "DATA_TABLE",
+        "inputType": "DATA_TABLE",
+        "width": 1160,
+        "height": 170,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Fees Amount",
+        "key": "fees_amount",
+        "input_type": "AGGREGATE_FUNCTION",
+        "inputType": "AGGREGATE_FUNCTION",
+        "width": 280,
+        "height": 70,
+        "x": 10,
+        "y": 190,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School Cost",
+        "key": "school_cost",
+        "input_type": "AGGREGATE_FUNCTION",
+        "inputType": "AGGREGATE_FUNCTION",
+        "width": 280,
+        "height": 70,
+        "x": 330,
+        "y": 190,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03d7": [
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 7.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d018e",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d0397#campus_name"
+        ]
+      },
+      {
+        "label": "Room",
+        "key": "room",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 65,
+        "x": 390,
+        "y": 5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": true
+        }
+      },
+      {
+        "label": "Room Size",
+        "key": "class_size",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 70,
+        "x": 10,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Is Active?",
+        "key": "is_active",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 70,
+        "x": 390,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "default_value": "Active",
+        "options": [
+          "Active",
+          "Inactive"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Room Description",
+        "key": "room_description",
+        "input_type": "MULTI_LINE_TEXT",
+        "inputType": "MULTI_LINE_TEXT",
+        "width": 720,
+        "height": 100,
+        "x": 10,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03d8": [
+      {
+        "key": "single_line_content",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "inputType": "SINGLE_LINE_CONTENT",
+        "width": 1190,
+        "height": 40,
+        "x": 10,
+        "y": 25,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "content": "Add Grade Book",
+        "styles": {
+          "label_color": "rgba(0, 0, 0, 1)",
+          "font": {
+            "name": "Helvetica",
+            "size": 16,
+            "style": 1,
+            "color": "#000000",
+            "font_size": 22
+          },
+          "_id": "655c7aa91f11a8382d0cbb41",
+          "line_size": 1,
+          "line_color": "#000000",
+          "border_type": "none",
+          "border_size": 1,
+          "inputTextAlignments": "center"
+        }
+      },
+      {
+        "label": "Grade Book",
+        "key": "grade_book",
+        "input_type": "DATA_TABLE",
+        "inputType": "DATA_TABLE",
+        "width": 1180,
+        "height": 145,
+        "x": 15,
+        "y": 88.0078125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Weighted Points",
+        "key": "weighted_points",
+        "input_type": "AGGREGATE_FUNCTION",
+        "inputType": "AGGREGATE_FUNCTION",
+        "width": 170,
+        "height": 70,
+        "x": 1030,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Weight",
+        "key": "weight",
+        "input_type": "AGGREGATE_FUNCTION",
+        "inputType": "AGGREGATE_FUNCTION",
+        "width": 180,
+        "height": 70,
+        "x": 830,
+        "y": 255,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Points",
+        "key": "points",
+        "input_type": "AGGREGATE_FUNCTION",
+        "inputType": "AGGREGATE_FUNCTION",
+        "width": 195,
+        "height": 70,
+        "x": 620,
+        "y": 260,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03d9": [
+      {
+        "key": "single_line_content",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "inputType": "SINGLE_LINE_CONTENT",
+        "width": 1190,
+        "height": 40,
+        "x": 15,
+        "y": 5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "content": "Default Schedule",
+        "styles": {
+          "label_color": "rgba(0, 0, 0, 1)",
+          "font": {
+            "name": "Helvetica",
+            "size": 16,
+            "style": 1,
+            "color": "#000000",
+            "font_size": 22
+          },
+          "_id": "655cb3f6016e0c285face392",
+          "line_size": 1,
+          "line_color": "#000000",
+          "border_type": "none",
+          "border_size": 0,
+          "inputTextAlignments": "center"
+        }
+      },
+      {
+        "label": "Session",
+        "key": "session",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 400,
+        "height": 60,
+        "x": 10,
+        "y": 50,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01af",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d6#session_name"
+        ]
+      },
+      {
+        "label": "Included Days",
+        "key": "included_days",
+        "input_type": "WEEKDAYS",
+        "inputType": "WEEKDAYS",
+        "width": 310,
+        "height": 60,
+        "x": 430,
+        "y": 50,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 130,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Hours",
+        "key": "hours",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 127.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "End Time",
+        "key": "end_time",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 130,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Room",
+        "key": "room",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 130,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01a2",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d7#room"
+        ]
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 130,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Add/Drop"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Sunday",
+        "key": "sunday",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 135,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 195,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 195,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Room",
+        "key": "room_1",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 200,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01a2",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d7#room"
+        ]
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 195,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Add/Drop"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 195.2578125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Monday",
+        "key": "monday",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 210,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 275,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01a2",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d7#room"
+        ]
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 270,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Add/Drop"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 275,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 275,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 270,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Tuesday",
+        "key": "tuesday",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 292.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 356.2578125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 356.2578125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1_1",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 351.2578125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1_1",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 356.2578125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01a2",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d7#room"
+        ]
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1_1",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 356.2578125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Add/Drop"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Wednesday",
+        "key": "wednesday",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 375,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 440,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 440,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1_1_1",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 440,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1_1_1",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 445,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01a2",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d7#room"
+        ]
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1_1_1",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 440,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Add/Drop"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Thursday",
+        "key": "thursday",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 450,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1_1_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 517.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1_1_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 517.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1_1_1_1",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 517.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1_1_1_1",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 522.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01a2",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d7#room"
+        ]
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1_1_1_1",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 517.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Add/Drop"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Friday",
+        "key": "friday",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 532.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Start Time",
+        "key": "start_time_1_1_1_1_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 210,
+        "y": 600,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "End Time",
+        "key": "end_time_1_1_1_1_1_1",
+        "input_type": "TIME",
+        "inputType": "TIME",
+        "width": 180,
+        "height": 60,
+        "x": 410,
+        "y": 600,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Hours",
+        "key": "hours_1_1_1_1_1_1",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 180,
+        "height": 60,
+        "x": 610,
+        "y": 600,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Room",
+        "key": "room_1_1_1_1_1_1",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 160,
+        "height": 60,
+        "x": 810,
+        "y": 605,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01a2",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d7#room"
+        ]
+      },
+      {
+        "label": "Activity Type",
+        "key": "activity_type_1_1_1_1_1_1",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 200,
+        "height": 60,
+        "x": 990,
+        "y": 600,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Add/Drop"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Saturday",
+        "key": "saturday",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 175,
+        "height": 30,
+        "x": 10,
+        "y": 615,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03de": [
+      {
+        "input_type": "SINGLE_LINE_CONTENT",
+        "inputType": "SINGLE_LINE_CONTENT",
+        "width": 540,
+        "height": 40,
+        "x": 10,
+        "y": 5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "content": "Add Other Education",
+        "styles": {
+          "label_color": "rgba(0, 0, 0, 1)",
+          "font": {
+            "name": "Helvetica",
+            "size": 16,
+            "style": 1,
+            "color": "#000000",
+            "font_size": 22
+          },
+          "_id": "655cb907016e0c285fad3882",
+          "line_size": 1,
+          "line_color": "#000000",
+          "background": "rgba(132, 187, 245, 1)",
+          "border_type": "",
+          "border_size": 7,
+          "border_color": "rgba(132, 187, 245, 1)"
+        }
+      },
+      {
+        "label": "Education Type",
+        "key": "education_type",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 460,
+        "height": 70,
+        "x": 10,
+        "y": 55,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "ATB",
+          "College",
+          "GED",
+          "High School",
+          "Junior School",
+          "Misc",
+          "Other",
+          "Vocational School"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "School Name",
+        "key": "school_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 605,
+        "height": 70,
+        "x": 585,
+        "y": 55,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Graduated Date",
+        "key": "graduated_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 120,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Address",
+        "key": "address",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 275,
+        "height": 70,
+        "x": 582.5,
+        "y": 120,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Address 2nd Line",
+        "key": "address_2nd_line",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 315,
+        "height": 70,
+        "x": 875,
+        "y": 120,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Graduated",
+        "key": "graduated",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 220,
+        "height": 35,
+        "x": 7.5,
+        "y": 140,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcript Requested",
+        "key": "transcript_requested",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 215,
+        "height": 40,
+        "x": 10,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcript Requested Date",
+        "key": "transcript_requested_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "City",
+        "key": "city",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 185,
+        "height": 70,
+        "x": 585,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "State",
+        "key": "state",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 205,
+        "height": 65,
+        "x": 780,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01cb",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d5#state_name"
+        ]
+      },
+      {
+        "label": "Zip",
+        "key": "zip",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 200,
+        "height": 70,
+        "x": 990,
+        "y": 185,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcript Received Date",
+        "key": "transcript_received_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 225,
+        "height": 70,
+        "x": 245,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School Phone",
+        "key": "school_phone",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 260,
+        "height": 70,
+        "x": 585,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School Fax",
+        "key": "school_fax",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 320,
+        "height": 70,
+        "x": 855,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcript Received",
+        "key": "transcript_received",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 215,
+        "height": 45,
+        "x": 10,
+        "y": 255,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Comments",
+        "key": "comments",
+        "input_type": "MULTI_LINE_TEXT",
+        "inputType": "MULTI_LINE_TEXT",
+        "width": 1185,
+        "height": 110,
+        "x": 10,
+        "y": 315,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03e5": [
+      {
+        "label": "Driver's License",
+        "key": "drivers_license",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 11,
+        "y": 5.711803436279297,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Social Security Card",
+        "key": "social_security_card",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 450,
+        "y": 5.711803436279297,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Official High School transcript or GED certificate",
+        "key": "official_high_school_transcript_or_ged_certificate",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 11,
+        "y": 125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Official College transcript(s)",
+        "key": "official_college_transcripts",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 400,
+        "height": 80,
+        "x": 450,
+        "y": 125,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Evaluation document(s) of foreign transcripts, high school, or college",
+        "key": "evaluation_documents_of_foreign_transcripts_high_school_or_college",
+        "input_type": "FILE",
+        "inputType": "FILE",
+        "width": 840,
+        "height": 75,
+        "x": 11,
+        "y": 245,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d03f4": [
+      {
+        "label": "Student ID",
+        "key": "student_id",
+        "input_type": "AUTO_INCREMENT_NUMBER",
+        "inputType": "AUTO_INCREMENT_NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "auto_increment_prefix": "EVCC-",
+        "auto_increment_starting_number": 1
+      },
+      {
+        "label": "Paternal Last Name",
+        "key": "paternal_last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Maternal Last Name",
+        "key": "maternal_last_name",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Photo",
+        "key": "photo",
+        "input_type": "IMAGE",
+        "inputType": "IMAGE",
+        "width": 200,
+        "height": 205,
+        "x": 840,
+        "y": 75,
+        "properties": {
+          "hideLabel": true,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "accept": "image/*"
+      },
+      {
+        "label": "Gender",
+        "key": "gender",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Male",
+          "Female",
+          "Other",
+          "Unknown"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Date of Birth",
+        "key": "date_of_birth",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 90,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Age",
+        "key": "age",
+        "input_type": "FORMULA",
+        "inputType": "FORMULA",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Place of Birth",
+        "key": "place_of_birth",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 170,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Marital Status",
+        "key": "marital_status",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Divorced or Widowed",
+          "Married or Remarried",
+          "Seperated",
+          "Single",
+          "Unknown"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Ethnicity",
+        "key": "ethnicity",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 250,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "HIspanic/Latino",
+          "American Indian or Alaska Native",
+          "Asian",
+          "Black or African American",
+          "Native Hawaiian or Other Pacific Islander\nWhite",
+          "U.S. Non Resident",
+          "Race and Ethnicity Unknown",
+          "White"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Country/Citizen",
+        "key": "country_citizen",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01b1",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03b5#country_name"
+        ]
+      },
+      {
+        "label": "Citizenship",
+        "key": "citizenship",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Eligible Non Citizen",
+          "Not Eligible",
+          "Not Set",
+          "US Citizen or (US National)"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "SSN",
+        "key": "ssn",
+        "input_type": "MASKED",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 220,
+        "height": 60,
+        "x": 770,
+        "y": 330,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "SSN Verified",
+        "key": "ssn_verified",
+        "input_type": "CHECKBOX",
+        "inputType": "CHECKBOX",
+        "width": 115,
+        "height": 15,
+        "x": 1000,
+        "y": 352.5,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Drivers License",
+        "key": "drivers_license",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Driver License State",
+        "key": "driver_license_state",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01cb",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d5#state_name"
+        ]
+      },
+      {
+        "label": "State of Residency",
+        "key": "state_of_residency",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 410,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01cb",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d5#state_name"
+        ]
+      },
+      {
+        "label": "FERPA Block",
+        "key": "ferpa_block",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Badge ID",
+        "key": "badge_id",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Previous College",
+        "key": "previous_college",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Prev Certifications/Licenses",
+        "key": "prev_certifications_licenses",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "High School GPA",
+        "key": "high_school_gpa",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Laptop",
+        "key": "laptop",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "School User Defined 3",
+        "key": "scholl_user_defined_3",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 650,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School User Defined 4",
+        "key": "scholl_user_defined_5_duplicate_1",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 650,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School User Defined 5",
+        "key": "scholl_user_defined_5",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 650,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School User Defined 6",
+        "key": "scholl_user_defined_6",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 730,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Current Date",
+        "key": "current_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 730,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d0419": [
+      {
+        "label": "Academic Calendar",
+        "key": "academic_calendar",
+        "input_type": "ACTION_BUTTON",
+        "inputType": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Attendance Analysis",
+        "key": "attendance_analysis",
+        "input_type": "ACTION_BUTTON",
+        "inputType": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 52,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Attendance (Individual Student Record)",
+        "key": "attendance_individual_student_record",
+        "input_type": "ACTION_BUTTON",
+        "inputType": "ACTION_BUTTON",
+        "width": 285,
+        "height": 30,
+        "x": 10,
+        "y": 93,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Attendance Incomplete",
+        "key": "attendance_incomplete",
+        "input_type": "ACTION_BUTTON",
+        "inputType": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 134,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Attendance Make Up Hours",
+        "key": "attendance_make_up_hours",
+        "input_type": "ACTION_BUTTON",
+        "inputType": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 174,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Attendance Tardy Hours",
+        "key": "attendance_tardy_hours",
+        "input_type": "ACTION_BUTTON",
+        "inputType": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 214,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Student Schedules",
+        "key": "student_schedules",
+        "input_type": "ACTION_BUTTON",
+        "inputType": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 254,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Transcripts",
+        "key": "transcripts",
+        "input_type": "ACTION_BUTTON",
+        "inputType": "ACTION_BUTTON",
+        "width": 200,
+        "height": 30,
+        "x": 10,
+        "y": 294,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ],
+    "695d0fcf2a9f5800129d0421": [
+      {
+        "key": "single_line_content_1",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "inputType": "SINGLE_LINE_CONTENT",
+        "width": 210,
+        "height": 30,
+        "x": 10,
+        "y": 10,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "content": "Program Enrollment",
+        "styles": {
+          "label_color": "rgba(0, 0, 0, 1)",
+          "font": {
+            "name": "Helvetica",
+            "size": 16,
+            "style": 1,
+            "color": "#000000",
+            "font_size": 14
+          },
+          "_id": "660d2d757ba38b50cd34d973",
+          "line_size": 1,
+          "line_color": "#000000",
+          "background": "",
+          "border_type": "",
+          "border_size": 0
+        }
+      },
+      {
+        "label": "Term",
+        "key": "term",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 50,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d019b",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03a2#begin_date",
+          "695d0fcf2a9f5800129d03a2#end_date"
+        ]
+      },
+      {
+        "label": "Program",
+        "key": "program",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 50,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01c5",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03bb#program_name"
+        ]
+      },
+      {
+        "label": "Enrollment Code",
+        "key": "enrollment",
+        "input_type": "CONCATENATE",
+        "inputType": "CONCATENATE",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 50,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Status",
+        "key": "status",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 130,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Active",
+          "Grad",
+          "Drop-Out",
+          "LOA",
+          "Cancelled",
+          "No Start"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Status Date",
+        "key": "status_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 130,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Session",
+        "key": "session",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 130,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01af",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03d6#session_name"
+        ]
+      },
+      {
+        "label": "Original Enrollment Status",
+        "key": "full__part_time",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 210,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "F - Full Time",
+          "3Q - 3/4 Time",
+          "H - Half Time",
+          "LH - Less than Half"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Current Enrollment Status",
+        "key": "current_enrollment_status",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 210,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "F - Full Time",
+          "3Q - 3/4 Time",
+          "H - Half Time",
+          "LH - Less than Half"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Student Group",
+        "key": "student_group",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 210,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01a5",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03a1#student_group"
+        ]
+      },
+      {
+        "label": "Term Block",
+        "key": "term_block",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 290,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01be",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d0394#term_block"
+        ]
+      },
+      {
+        "label": "Expected Graduate Date",
+        "key": "expected_graduate_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 290,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Contract Signed Date",
+        "key": "lead_entry_date___time_1",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 290,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Contract End Date",
+        "key": "lead_entry_date___time_1_1",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 370,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "key": "single_line_content_1_1",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "inputType": "SINGLE_LINE_CONTENT",
+        "width": 220,
+        "height": 20,
+        "x": 10,
+        "y": 450,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "content": "Funding Details",
+        "styles": {
+          "label_color": "rgba(0, 0, 0, 1)",
+          "font": {
+            "name": "Helvetica",
+            "size": 16,
+            "style": 1,
+            "color": "#000000",
+            "font_size": 14
+          },
+          "_id": "660d2d757ba38b50cd34d976",
+          "line_size": 1,
+          "line_color": "#000000",
+          "background": "",
+          "border_type": "",
+          "border_size": 0
+        }
+      },
+      {
+        "label": "1098T Reporting",
+        "key": "1098t_reporting",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Normal",
+          "Exclude",
+          "Future Tuition Recieved",
+          "Future Tuition Recieved(Less than half time)"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "IPEDS Enrollment Status",
+        "key": "ipeds_enrollment_status",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "First Time/Full Time",
+          "First Time/Part Time",
+          "Non First Time\\Full Time",
+          "Non First Time\\Part Time"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Funding",
+        "key": "funding",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 490,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01c7",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d03cd#funding"
+        ]
+      },
+      {
+        "label": "COE CPL Special",
+        "key": "coe_cpl_special",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 570,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Normal",
+          "Other",
+          "Special",
+          "CPL Exclude",
+          "CPL Special Exclude"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "key": "single_line_content_1_1_1",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "inputType": "SINGLE_LINE_CONTENT",
+        "width": 220,
+        "height": 30,
+        "x": 10,
+        "y": 650,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "content": "Lead Management Details",
+        "styles": {
+          "label_color": "rgba(0, 0, 0, 1)",
+          "font": {
+            "name": "Helvetica",
+            "size": 16,
+            "style": 1,
+            "color": "#000000",
+            "font_size": 14
+          },
+          "_id": "660d2d757ba38b50cd34d979",
+          "line_size": 1,
+          "line_color": "#000000",
+          "background": "",
+          "border_type": "",
+          "border_size": 0
+        }
+      },
+      {
+        "label": "Lead Entry Date",
+        "key": "lead_entry_date___time",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 690,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Admission Rep",
+        "key": "admission_reps",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 690,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d018d",
+        "allow_multiple": false,
+        "primary_fields": [
+          "62b4145c3fd6fa779848acb6#name"
+        ]
+      },
+      {
+        "label": "Lead Source",
+        "key": "lead_source",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 690,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d0191",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d0399#source_name"
+        ]
+      },
+      {
+        "label": "Campus",
+        "key": "campus",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 770,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d018e",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d0397#campus_name"
+        ]
+      },
+      {
+        "label": "Location",
+        "key": "location",
+        "input_type": "ENTITY",
+        "inputType": "ENTITY",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 770,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "entity_id": "695d0fcf2a9f5800129d01fe",
+        "allow_multiple": false,
+        "primary_fields": [
+          "695d0fcf2a9f5800129d0418#location"
+        ]
+      },
+      {
+        "key": "single_line_content_1_1_1_1",
+        "input_type": "SINGLE_LINE_CONTENT",
+        "inputType": "SINGLE_LINE_CONTENT",
+        "width": 220,
+        "height": 25,
+        "x": 10,
+        "y": 850,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "content": "Educational Details",
+        "styles": {
+          "label_color": "#2B2D2F",
+          "font": {
+            "name": "Helvetica",
+            "size": 16,
+            "style": 1,
+            "color": "#000000",
+            "font_size": 14
+          },
+          "_id": "660d2d757ba38b50cd34d9c1",
+          "line_size": 1,
+          "line_color": "#000000",
+          "background": "",
+          "border_type": "",
+          "border_size": 0
+        }
+      },
+      {
+        "label": "Board Status",
+        "key": "board_status",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 890,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "Passed",
+          "Non Passed"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Course State",
+        "key": "course_state",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 890,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "DC",
+          "Maryland",
+          "Ohio",
+          "Virginia"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "Board Date",
+        "key": "board_date",
+        "input_type": "DATE",
+        "inputType": "DATE",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 890,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "Intended Licensure State",
+        "key": "intended_licensure_state",
+        "input_type": "SELECT",
+        "inputType": "SELECT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 970,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        },
+        "options": [
+          "-"
+        ],
+        "allow_multiple": false
+      },
+      {
+        "label": "School Defined 1",
+        "key": "school_defined_1",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 970,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School Defined 2",
+        "key": "school_defined_2",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 770,
+        "y": 970,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "EC",
+        "key": "ec",
+        "input_type": "NUMBER",
+        "inputType": "NUMBER",
+        "width": 340,
+        "height": 60,
+        "x": 390,
+        "y": 1050,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      },
+      {
+        "label": "School Defined 3",
+        "key": "school_defined_3",
+        "input_type": "SINGLE_LINE_TEXT",
+        "inputType": "SINGLE_LINE_TEXT",
+        "width": 340,
+        "height": 60,
+        "x": 10,
+        "y": 1050,
+        "properties": {
+          "hideLabel": false,
+          "hideField": true
+        },
+        "validations": {
+          "required": false
+        }
+      }
+    ]
+  }
+}
