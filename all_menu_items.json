@@ -1,0 +1,610 @@
+{
+  "menu": [
+    {
+      "title": "Parent",
+      "url": "/695d0fcf2a9f5800129d018a",
+      "icon": "block-portfolio.svg",
+      "isActive": true
+    },
+    {
+      "title": "695d0fcf2a9f5800129d005c",
+      "url": "/695d0fcf2a9f5800129d018b",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Vendor",
+      "url": "/695d0fcf2a9f5800129d018c",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Admission Reps",
+      "url": "/695d0fcf2a9f5800129d018d",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Campus",
+      "url": "/695d0fcf2a9f5800129d018e",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Lead Contact Source",
+      "url": "/695d0fcf2a9f5800129d018f",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Lead Source Group",
+      "url": "/695d0fcf2a9f5800129d0190",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Lead Source",
+      "url": "/695d0fcf2a9f5800129d0191",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Enrollment Status Scale",
+      "url": "/695d0fcf2a9f5800129d0192",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Attendance Code",
+      "url": "/695d0fcf2a9f5800129d0193",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Grade Scale",
+      "url": "/695d0fcf2a9f5800129d0194",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Attendance Activity Type",
+      "url": "/695d0fcf2a9f5800129d0195",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Fee Type",
+      "url": "/695d0fcf2a9f5800129d0196",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course Type",
+      "url": "/695d0fcf2a9f5800129d0197",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Drop Reason",
+      "url": "/695d0fcf2a9f5800129d0198",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Grade Book Type",
+      "url": "/695d0fcf2a9f5800129d0199",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course Group",
+      "url": "/695d0fcf2a9f5800129d019a",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Term",
+      "url": "/695d0fcf2a9f5800129d019b",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Department",
+      "url": "/695d0fcf2a9f5800129d019c",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Employee",
+      "url": "/695d0fcf2a9f5800129d019d",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Program Grade Book Code",
+      "url": "/695d0fcf2a9f5800129d019e",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Company Question Group",
+      "url": "/695d0fcf2a9f5800129d019f",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Event Other",
+      "url": "/695d0fcf2a9f5800129d01a0",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Note Types",
+      "url": "/695d0fcf2a9f5800129d01a1",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Room",
+      "url": "/695d0fcf2a9f5800129d01a2",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Courses",
+      "url": "/695d0fcf2a9f5800129d01a3",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Employee Note Status",
+      "url": "/695d0fcf2a9f5800129d01a4",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Group",
+      "url": "/695d0fcf2a9f5800129d01a5",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Transfer Status",
+      "url": "/695d0fcf2a9f5800129d01a6",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Ledger Code",
+      "url": "/695d0fcf2a9f5800129d01a7",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Company Event Type",
+      "url": "/695d0fcf2a9f5800129d01a8",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Company Source",
+      "url": "/695d0fcf2a9f5800129d01a9",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Company Questionnaire",
+      "url": "/695d0fcf2a9f5800129d01aa",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Placement Type",
+      "url": "/695d0fcf2a9f5800129d01ab",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Event Types",
+      "url": "/695d0fcf2a9f5800129d01ac",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Status",
+      "url": "/695d0fcf2a9f5800129d01ad",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Guarantor",
+      "url": "/695d0fcf2a9f5800129d01ae",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Session",
+      "url": "/695d0fcf2a9f5800129d01af",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Document Type",
+      "url": "/695d0fcf2a9f5800129d01b0",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Countries",
+      "url": "/695d0fcf2a9f5800129d01b1",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Transcript Group",
+      "url": "/695d0fcf2a9f5800129d01b2",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Placement Status",
+      "url": "/695d0fcf2a9f5800129d01b3",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Task Status",
+      "url": "/695d0fcf2a9f5800129d01b4",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Task Type",
+      "url": "/695d0fcf2a9f5800129d01b5",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Task Other",
+      "url": "/695d0fcf2a9f5800129d01b6",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Event Status",
+      "url": "/695d0fcf2a9f5800129d01b7",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Questionnaires",
+      "url": "/695d0fcf2a9f5800129d01b8",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Program Grade Book",
+      "url": "/695d0fcf2a9f5800129d01b9",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course Offering",
+      "url": "/695d0fcf2a9f5800129d01ba",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Academic Calender",
+      "url": "/695d0fcf2a9f5800129d01bb",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Requirements",
+      "url": "/695d0fcf2a9f5800129d01bc",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Employee Note Type",
+      "url": "/695d0fcf2a9f5800129d01bd",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Term Block",
+      "url": "/695d0fcf2a9f5800129d01be",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Admissions - SIS (Leads)",
+      "url": "/695d0fcf2a9f5800129d01bf",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Program Group",
+      "url": "/695d0fcf2a9f5800129d01c0",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "SOC Code",
+      "url": "/695d0fcf2a9f5800129d01c1",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Lead Status",
+      "url": "/695d0fcf2a9f5800129d01c2",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Company Status",
+      "url": "/695d0fcf2a9f5800129d01c3",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Verification Source",
+      "url": "/695d0fcf2a9f5800129d01c4",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Program",
+      "url": "/695d0fcf2a9f5800129d01c5",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Note Status",
+      "url": "/695d0fcf2a9f5800129d01c6",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Funding",
+      "url": "/695d0fcf2a9f5800129d01c7",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Lender",
+      "url": "/695d0fcf2a9f5800129d01c8",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Servicer",
+      "url": "/695d0fcf2a9f5800129d01c9",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Instructor",
+      "url": "/695d0fcf2a9f5800129d01ca",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "State",
+      "url": "/695d0fcf2a9f5800129d01cb",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Tuition Table",
+      "url": "/695d0fcf2a9f5800129d01cc",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Financial Plan",
+      "url": "/695d0fcf2a9f5800129d01cd",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Notes",
+      "url": "/695d0fcf2a9f5800129d01ce",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Events",
+      "url": "/695d0fcf2a9f5800129d01cf",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Probation",
+      "url": "/695d0fcf2a9f5800129d01d0",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Program Requirement",
+      "url": "/695d0fcf2a9f5800129d01d1",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Admission Documents",
+      "url": "/695d0fcf2a9f5800129d01d2",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "AY Info",
+      "url": "/695d0fcf2a9f5800129d01d3",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "LOA",
+      "url": "/695d0fcf2a9f5800129d01d4",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Grade Setup",
+      "url": "/695d0fcf2a9f5800129d01d5",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Tuition & Fees",
+      "url": "/695d0fcf2a9f5800129d01d6",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Course Offering - Schedule",
+      "url": "/695d0fcf2a9f5800129d01d7",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Company",
+      "url": "/695d0fcf2a9f5800129d01d8",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Sub Lead Status",
+      "url": "/695d0fcf2a9f5800129d01d9",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Registrar SIS",
+      "url": "/695d0fcf2a9f5800129d01da",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Enrollment - Registrar",
+      "url": "/695d0fcf2a9f5800129d01db",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Enrollment Tasks",
+      "url": "/695d0fcf2a9f5800129d01dc",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Enrollment Documents",
+      "url": "/695d0fcf2a9f5800129d01dd",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Grade Scale Setup",
+      "url": "/695d0fcf2a9f5800129d01de",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Final Grade",
+      "url": "/695d0fcf2a9f5800129d01df",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Attendance - Records",
+      "url": "/695d0fcf2a9f5800129d01e0",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Grade Posting",
+      "url": "/695d0fcf2a9f5800129d01e1",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Attendance Entry - Scheduled",
+      "url": "/695d0fcf2a9f5800129d01e2",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Enrollment Status",
+      "url": "/695d0fcf2a9f5800129d01e3",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Lead Contacts",
+      "url": "/695d0fcf2a9f5800129d01e4",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Missed Follow Up Tracker",
+      "url": "/695d0fcf2a9f5800129d01e5",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Admission Enquiry",
+      "url": "/695d0fcf2a9f5800129d01e6",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Academic Progress",
+      "url": "/695d0fcf2a9f5800129d01e7",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Fee Estimate",
+      "url": "/695d0fcf2a9f5800129d01e8",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Disbursements",
+      "url": "/695d0fcf2a9f5800129d01e9",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Ledger",
+      "url": "/695d0fcf2a9f5800129d01ea",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Create Schedule",
+      "url": "/695d0fcf2a9f5800129d01eb",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Payment Type",
+      "url": "/695d0fcf2a9f5800129d01ec",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Post Ledger",
+      "url": "/695d0fcf2a9f5800129d01ed",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Financial Aid",
+      "url": "/695d0fcf2a9f5800129d01ee",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Non-Scheduled Attendance Entry",
+      "url": "/695d0fcf2a9f5800129d01ef",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Contacts",
+      "url": "/695d0fcf2a9f5800129d01f0",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Attendance posting  instructor",
+      "url": "/695d0fcf2a9f5800129d01f1",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Grade Posting For instructor",
+      "url": "/695d0fcf2a9f5800129d01f2",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Admissions Tasks",
+      "url": "/695d0fcf2a9f5800129d01f3",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Transfer Credit",
+      "url": "/695d0fcf2a9f5800129d01f4",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Payment Batch",
+      "url": "/695d0fcf2a9f5800129d01f5",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Misc Batch",
+      "url": "/695d0fcf2a9f5800129d01f6",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Tuition Batch",
+      "url": "/695d0fcf2a9f5800129d01f7",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Student Enquiry Form",
+      "url": "/695d0fcf2a9f5800129d01f8",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Non Schedule -Ins",
+      "url": "/695d0fcf2a9f5800129d01f9",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Grade Change Request Form",
+      "url": "/695d0fcf2a9f5800129d01fa",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Attendance Regularization",
+      "url": "/695d0fcf2a9f5800129d01fb",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Bulk Ledger Posting",
+      "url": "/695d0fcf2a9f5800129d01fc",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Initial Contact",
+      "url": "/695d0fcf2a9f5800129d01fd",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Location",
+      "url": "/695d0fcf2a9f5800129d01fe",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "SAP Warning",
+      "url": "/695d0fcf2a9f5800129d01ff",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "SAP Group",
+      "url": "/695d0fcf2a9f5800129d0200",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Timezone",
+      "url": "/695d0fcf2a9f5800129d0201",
+      "icon": "block-portfolio.svg"
+    },
+    {
+      "title": "Follow-up Slot Booking",
+      "url": "/695d0fcf2a9f5800129d0202",
+      "icon": "block-portfolio.svg"
+    }
+  ]
+}
